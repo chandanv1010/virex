@@ -12,3 +12,6 @@ package-lock.json
 composer.lock
 npm-debug.log
 yarn-error.log
+# generated every 30 min by `php artisan sitemap:generate` (cron)
+/public/sitemap.xml
+/public/sitemap.xml.tmp
